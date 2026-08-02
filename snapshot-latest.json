@@ -1,0 +1,34 @@
+{
+  "snapshot_method": "BlockScout API current holders (real-time snapshot)",
+  "snapshot_date": "2026-08-02T19:08:46Z",
+  "block_number": 62332289,
+  "token": "FUCKPEPE",
+  "token_name": "FUCK PEPE",
+  "contract": "0xA6D7137aF64280e3eb8715aB6766740984Dd35E7",
+  "chain": "dogechain",
+  "decimals": 9,
+  "total_supply": "420690000000000000000000",
+  "total_supply_formatted": "420,690,000,000,000",
+  "holders_count": 4897,
+  "total_balance_raw": "420348017960500725874274",
+  "total_balance_formatted": "420,348,017,960,500.75",
+  "supply_coverage_pct": "99.92%",
+  "top10_pct": "93.72%",
+  "top100_pct": "99.92%",
+  "distribution": {
+    "top10_addresses": [
+      "0x73b56aa56b35a9eb062ebb0e187fe0f2603dbd25",
+      "0x000000000000000000000000000000000000dead",
+      "0xdca31b979661e5752afd4b878f4f301b2cbefe58",
+      "0xd31d96be6a2414600fdba03e11f43833a362dd53",
+      "0x7262c973e6b8c550e75e1c5ad87e371592d01aee",
+      "0x0c530a7bd7f3263f93b985f0aa9393959d6fdf46",
+      "0xc99586f31162e1118fd1d9a5efb4bf206bcbee92",
+      "0xc31c3666043ca65dfd78ce5d2bde550ec7b99ed2",
+      "0x36d790301a18138b0c78c90f2a116ca11e8e7d73",
+      "0xb5ca724cf2680c24226fad2a37b71cb342373b7e"
+    ],
+    "top10_pct": "93.72%",
+    "top100_pct": "99.92%"
+  }
+}
