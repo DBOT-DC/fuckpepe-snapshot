@@ -1,13 +1,15 @@
 {
-  "snapshot_method": "eth_getLogs Transfer event replay",
+  "snapshot_method": "Exact eth_call balanceOf at historical block (block 59,922,100)",
   "snapshot_date": "2026-06-07T23:59:58Z",
   "block_number": 59922100,
   "token": "FUCKPEPE",
   "contract": "0xA6D7137aF64280e3eb8715aB6766740984Dd35E7",
   "decimals": 9,
   "total_supply": "420690000000000000000000",
-  "holders_count": 4944,
-  "total_balance_raw": "162976769954132348079186",
-  "supply_coverage_pct": "38.74%",
-  "transfer_events_replayed": 20010
+  "holders_count": 4919,
+  "total_balance_raw": "402909868624251546602768",
+  "supply_coverage_pct": "95.77%",
+  "queried_addresses": 4996,
+  "errors": 0,
+  "token_contract_balance": "140953016055423906444"
 }
