@@ -1,0 +1,445 @@
+{
+  "snapshot_method": "BlockScout API current holders (real-time snapshot)",
+  "snapshot_date": "2026-08-08T10:48:33Z",
+  "block_number": 62576379,
+  "token": "FUCKPEPE",
+  "token_name": "FUCK PEPE",
+  "contract": "0xA6D7137aF64280e3eb8715aB6766740984Dd35E7",
+  "chain": "dogechain",
+  "decimals": 9,
+  "total_supply": "420690000000000000000000",
+  "total_supply_formatted": "420,690,000,000,000",
+  "holders_count": 4897,
+  "total_balance_raw": "420387997918021587482192",
+  "total_balance_formatted": "420,387,997,918,021.56",
+  "supply_coverage_pct": "99.93%",
+  "top10_pct": "93.22%",
+  "top100_pct": "99.93%",
+  "holders_top100": [
+    {
+      "address": "0x73b56aa56b35a9eb062ebb0e187fe0f2603dbd25",
+      "value": "122489157404354682718389"
+    },
+    {
+      "address": "0x000000000000000000000000000000000000dead",
+      "value": "80210246202409435672825"
+    },
+    {
+      "address": "0x93026adf911501cd2fa7cd4d8b23bc3a1711b77a",
+      "value": "74105144519653308718754"
+    },
+    {
+      "address": "0xd31d96be6a2414600fdba03e11f43833a362dd53",
+      "value": "49300212993755071031076"
+    },
+    {
+      "address": "0x7262c973e6b8c550e75e1c5ad87e371592d01aee",
+      "value": "20750382694797044601378"
+    },
+    {
+      "address": "0x0c530a7bd7f3263f93b985f0aa9393959d6fdf46",
+      "value": "14500330322384558454337"
+    },
+    {
+      "address": "0xc99586f31162e1118fd1d9a5efb4bf206bcbee92",
+      "value": "10575023778857683166044"
+    },
+    {
+      "address": "0xc31c3666043ca65dfd78ce5d2bde550ec7b99ed2",
+      "value": "10188741659177501812200"
+    },
+    {
+      "address": "0x36d790301a18138b0c78c90f2a116ca11e8e7d73",
+      "value": "6315158827874387867822"
+    },
+    {
+      "address": "0xb5ca724cf2680c24226fad2a37b71cb342373b7e",
+      "value": "3744944883487472753426"
+    },
+    {
+      "address": "0x40d0e7702b5786222bb9c2708e8af5bff7f16c26",
+      "value": "2904642719855340888898"
+    },
+    {
+      "address": "0x7664c437c6629c3e41971e5d2d080c3d5eb2d875",
+      "value": "2838605099043993850944"
+    },
+    {
+      "address": "0xdca31b979661e5752afd4b878f4f301b2cbefe58",
+      "value": "2144346805651460419415"
+    },
+    {
+      "address": "0x1904d4baf16d58a8ebe99db44854e888f94763d8",
+      "value": "2012300547826801245935"
+    },
+    {
+      "address": "0x9bad4cca2435339e7b3dcb1941fb835cc53c6bbb",
+      "value": "1781070492264790313557"
+    },
+    {
+      "address": "0x5e147de08414ea91f9b5432662e4952ef729a06e",
+      "value": "1429001556417174763065"
+    },
+    {
+      "address": "0x2e909729016eb1013a197e05210e35ce4435abc4",
+      "value": "1339467445071420299038"
+    },
+    {
+      "address": "0xf67206a12e8b01751b21ccb75144e052d883a63b",
+      "value": "1256646764659533422272"
+    },
+    {
+      "address": "0xf9dafaf418ee86a110a6949a89f3168ac1dd291e",
+      "value": "1216795051122014898863"
+    },
+    {
+      "address": "0x7c5f4dfcbe4d6a3e3dfbb5bfeb3ef9e6bf16aad7",
+      "value": "961182504210315093818"
+    },
+    {
+      "address": "0x1a7bb7eacf0cf1ce093c35bcc6866fa9fb60ba06",
+      "value": "925384462014840264517"
+    },
+    {
+      "address": "0x9c2f161c306cce103b442c993f2bb43098bd0161",
+      "value": "880142875467161947671"
+    },
+    {
+      "address": "0x1eb311e6f0ba79f703f6792e86b4c752210c9c71",
+      "value": "651779101590013564293"
+    },
+    {
+      "address": "0xd4a085bf7d6eb423d9c304dfe6104d5df35b8ebc",
+      "value": "631230038065051543742"
+    },
+    {
+      "address": "0xa23d0b843a1b617776700c002c8872e032cc7533",
+      "value": "473774920600533011022"
+    },
+    {
+      "address": "0xe59082534743d2afdd820d71c0a481f4840b5989",
+      "value": "444911257332131863322"
+    },
+    {
+      "address": "0x9ed1acdc0165222b0953aaf711f2d56da0c4b18d",
+      "value": "334774416347829822115"
+    },
+    {
+      "address": "0x28bcee44db549d78951b97f759eb86572e5ebcd4",
+      "value": "303710419271401901037"
+    },
+    {
+      "address": "0x13629314348649ed8794b6a1c4372f4c46a7fa6e",
+      "value": "303274251433471511799"
+    },
+    {
+      "address": "0xa12bdcb79e7d54e21209e0380ba7354457092934",
+      "value": "290955126682094966179"
+    },
+    {
+      "address": "0xbb9b9b2a4ec98d27726c05f11b86dd90981f182e",
+      "value": "290948768511762183236"
+    },
+    {
+      "address": "0x1c5176eb4a36b0a452231d858f08c4b9f8cdb747",
+      "value": "288820940983304388051"
+    },
+    {
+      "address": "0xfe06e0ae440bc0bb6afbbd71e4d2287b591169d3",
+      "value": "279732461843511933589"
+    },
+    {
+      "address": "0x33b2c1b566cce029eb17f2281012e14a4e600e40",
+      "value": "279405259537707703984"
+    },
+    {
+      "address": "0x2ecb2608e07963236e184b3e109d619f5a794a11",
+      "value": "272071443617890810027"
+    },
+    {
+      "address": "0x692782fc3e405c89b9b423183993b7c72cab3470",
+      "value": "232655611419031320718"
+    },
+    {
+      "address": "0x2b7cfa28270317396848981e7caa1aaf5a9939c2",
+      "value": "214037943044702312927"
+    },
+    {
+      "address": "0x33c876509194625c8c2033dbf24edd3a15e9f1e5",
+      "value": "211363626105144901074"
+    },
+    {
+      "address": "0x6b9f24eff9afaaa8101e18766ea74a73d425f3c0",
+      "value": "154351864938194198123"
+    },
+    {
+      "address": "0xa21739fa05b019c16d324e6750c3c2f0b2f95d58",
+      "value": "152764484923407617928"
+    },
+    {
+      "address": "0xdf223a269ce2a5b6845a0ef4a92ecc4fdae69dd5",
+      "value": "151582158379116309127"
+    },
+    {
+      "address": "0x39be7870752834972269de945a1e61318d7f1dc1",
+      "value": "149830075953699473321"
+    },
+    {
+      "address": "0x97fef2ec997c4ed862e85d2c72416333f95496a3",
+      "value": "143650622887709887873"
+    },
+    {
+      "address": "0x4f8b27d3b52bc37ba55831e894f8f0aded48189e",
+      "value": "142365238548207262444"
+    },
+    {
+      "address": "0x81ab9606a43e6726e6426e38085f1c4aae5f1226",
+      "value": "140439216703716793200"
+    },
+    {
+      "address": "0x92f457c4c051feceab44a3b5241232843d5659fd",
+      "value": "136994171664753000647"
+    },
+    {
+      "address": "0xe5c99e2c4e3b45a375c13844c93440aa5d2b12bb",
+      "value": "121529023667680050668"
+    },
+    {
+      "address": "0x73bbc753765a27f71ac0fb1d1ed7aecbafb316f3",
+      "value": "120878067727567571555"
+    },
+    {
+      "address": "0x94c996cb6121702ea37708b4e2b303b20aef8ad6",
+      "value": "109279755819859217587"
+    },
+    {
+      "address": "0xda5faaac36345d52e65a4a8bc26dc4058415bfe5",
+      "value": "105408409977746598215"
+    },
+    {
+      "address": "0xa6d7137af64280e3eb8715ab6766740984dd35e7",
+      "value": "103111918574738266174"
+    },
+    {
+      "address": "0x51ef25f6bdfcde75aba7a7c8e7b0e8954df739f7",
+      "value": "101583121464635155031"
+    },
+    {
+      "address": "0xac52f7ac7078e9d00df8042ea8e258ad53076e3b",
+      "value": "88613544232004652271"
+    },
+    {
+      "address": "0x54a62bb1953573d6cfb3468aebf4c1e5320e26ad",
+      "value": "81843756909942024917"
+    },
+    {
+      "address": "0x0608037fd563fa0d159adb934ffc9035df56fb88",
+      "value": "81289799265696294826"
+    },
+    {
+      "address": "0x68c67f07619d7b016212411317ca23ecdefd99c9",
+      "value": "64657055600777178830"
+    },
+    {
+      "address": "0x0684e49cbc62c57ffbfd133aaff7f53d5d356944",
+      "value": "61221281353505176145"
+    },
+    {
+      "address": "0x524ffc273240722273eb9bbf27873074629b63a7",
+      "value": "60649403518400679486"
+    },
+    {
+      "address": "0xff138dabd420690d0f8530cd9b359ee73c0606cd",
+      "value": "56837582761763795879"
+    },
+    {
+      "address": "0xd2b8ea2f32effd8a1371051805fe4cf58bd56623",
+      "value": "52107624092957582528"
+    },
+    {
+      "address": "0x56ce632320b8af872b9ef5b94c4a483a63f1ee26",
+      "value": "42644637444743076428"
+    },
+    {
+      "address": "0x1187a507096932197fa6ea44b66bf8736337947c",
+      "value": "41800043718698415049"
+    },
+    {
+      "address": "0xc961349113118b964f66feb0b8d8754699d861f1",
+      "value": "40908913015593256672"
+    },
+    {
+      "address": "0x45fdab3008e8f85afa683b3dae84e73074e4b788",
+      "value": "40897676933963985530"
+    },
+    {
+      "address": "0x513786f9f620425dca3623bc3583d9fe095d1ecb",
+      "value": "40000041709715958847"
+    },
+    {
+      "address": "0x56563f3c49da8fda97940c99ea8c14be4ecf3f8f",
+      "value": "39073923170137044408"
+    },
+    {
+      "address": "0x80de4fd177a1f9c34dcce96449c75408c30fb61c",
+      "value": "37688491256277510922"
+    },
+    {
+      "address": "0x8efd5d0a5240637d1ae34a0f8646c366a199dd94",
+      "value": "37132793368976567084"
+    },
+    {
+      "address": "0x94e9c1dec01956416a710d3e72133beddeb84012",
+      "value": "35801637071523319159"
+    },
+    {
+      "address": "0x70ef85807523536a2565a0e6cfb932ed975ccfe4",
+      "value": "35801637071523319159"
+    },
+    {
+      "address": "0xb02a4a98405daa4199e816136ea414b2207cfda4",
+      "value": "34082484772044404311"
+    },
+    {
+      "address": "0x744cf9668ae90115ed0c1bc112c6bc8f9f4fe877",
+      "value": "24381057876884259950"
+    },
+    {
+      "address": "0x2544a0d4a881d5c5d7f4c212ef178b362ad6fc16",
+      "value": "20565690455701298352"
+    },
+    {
+      "address": "0xff3dae5a61f57498f98261574a19e334a55bd48a",
+      "value": "20000038291312876249"
+    },
+    {
+      "address": "0xc8c16208f31d8eae271ef28d19c77b9317c189df",
+      "value": "17779499565773748471"
+    },
+    {
+      "address": "0x73864f7cdf916137dba60554739075d687d62e68",
+      "value": "17247986177121853144"
+    },
+    {
+      "address": "0x9d7f4fe986e45dbdefa6ccb42f77278ba8cd3602",
+      "value": "17146266966229411521"
+    },
+    {
+      "address": "0xa7847276ce920cacb5b72c8adfb290a2ebd7dce3",
+      "value": "13424069034754666223"
+    },
+    {
+      "address": "0x06f3fffe777d69c0575bf51357d2e965f6385d9b",
+      "value": "12478730875355808477"
+    },
+    {
+      "address": "0x4c57e8b9835afee400ac0c5d1657390af7831985",
+      "value": "10684759049596400890"
+    },
+    {
+      "address": "0xcef6e423bdda75216373091b57fa30684673267e",
+      "value": "10136094796662773148"
+    },
+    {
+      "address": "0x004db9514506c4f9c842036cbc05ef9a6be21c25",
+      "value": "8706990147332006353"
+    },
+    {
+      "address": "0x6d073759d4249c9949f081b5788fe60e952336cf",
+      "value": "8280141082993476366"
+    },
+    {
+      "address": "0xb8445ca92b6effc2495f14a543e4ba52e0b38aed",
+      "value": "6447840172533045554"
+    },
+    {
+      "address": "0x66d062093b3a9b498a28706800f2d84bfdd4b110",
+      "value": "4269910372123073856"
+    },
+    {
+      "address": "0xbfbdffde47f23f5f12a7d90b46271183ebee485d",
+      "value": "2179702288208495253"
+    },
+    {
+      "address": "0x57721412e570ab10bee33721977bc97d0d4d1822",
+      "value": "2089508020440050940"
+    },
+    {
+      "address": "0x19383476545a1f315c6c1504ee7d19ae9f531139",
+      "value": "2014154937445287550"
+    },
+    {
+      "address": "0x73d52bf205839bb5b090ad68d8691a2462492bf1",
+      "value": "1923199361321753110"
+    },
+    {
+      "address": "0x02fe1145298ca125edad966c64faf0a966d4dee3",
+      "value": "1913565890004843065"
+    },
+    {
+      "address": "0x18d9ec82cc76e1a4f49f9ae08dc55c6f7ce139f9",
+      "value": "1632241712982434369"
+    },
+    {
+      "address": "0x1551a328b4d4382ca9dc9b51c683b9fa21e193f6",
+      "value": "1415536151780552976"
+    },
+    {
+      "address": "0x1db15ee831d96663d214dabe73fd672e60aede06",
+      "value": "1144528629657740294"
+    },
+    {
+      "address": "0x6c75e5932b940d97395d649b97d213760bda0f69",
+      "value": "523104101918708044"
+    },
+    {
+      "address": "0x31522cc95c2d1a2c9f8a78c3b58f7f4cf21dc2b0",
+      "value": "507305337479104329"
+    },
+    {
+      "address": "0x08d15afd57122654605c32c961d9d0d4b6b6b10f",
+      "value": "453269564244638055"
+    },
+    {
+      "address": "0x67a76fde0caca66b545949c9ad9234e0e35e652d",
+      "value": "328521411443016530"
+    },
+    {
+      "address": "0x4d1a4b97bbb07c4d9b9c9e87af9cde22558c5285",
+      "value": "301353196621868572"
+    },
+    {
+      "address": "0x09fbc07276ee8e622942eeaee1426e1f585ab721",
+      "value": "232056511216277491"
+    },
+    {
+      "address": "0xc271fa9b1afb3b9d4dd0e5eeaba92c97ba3e2b1e",
+      "value": "206581959770908569"
+    }
+  ],
+  "distribution": {
+    "top10_addresses": [
+      "0x73b56aa56b35a9eb062ebb0e187fe0f2603dbd25",
+      "0x000000000000000000000000000000000000dead",
+      "0x93026adf911501cd2fa7cd4d8b23bc3a1711b77a",
+      "0xd31d96be6a2414600fdba03e11f43833a362dd53",
+      "0x7262c973e6b8c550e75e1c5ad87e371592d01aee",
+      "0x0c530a7bd7f3263f93b985f0aa9393959d6fdf46",
+      "0xc99586f31162e1118fd1d9a5efb4bf206bcbee92",
+      "0xc31c3666043ca65dfd78ce5d2bde550ec7b99ed2",
+      "0x36d790301a18138b0c78c90f2a116ca11e8e7d73",
+      "0xb5ca724cf2680c24226fad2a37b71cb342373b7e"
+    ],
+    "top10_pct": "93.22%",
+    "top100_pct": "99.93%"
+  },
+  "baseline_ref": {
+    "date": "2026-06-07T23:59:58Z",
+    "holders": 4919
+  },
+  "reconciliation": {
+    "baseline_holders": 4919,
+    "current_holders": 4897,
+    "holder_change": -22
+  }
+}
